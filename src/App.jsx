@@ -2,6 +2,7 @@ import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
 import Services from './components/Services.jsx';
+import Inspirations from './components/Inspirations.jsx';
 import Gallery from './components/Gallery.jsx';
 import Method from './components/Method.jsx';
 import Contact from './components/Contact.jsx';
@@ -16,6 +17,7 @@ export default function App() {
         <Hero />
         <About />
         <Services />
+        <Inspirations />
         <Gallery />
         <Method />
         <Contact />

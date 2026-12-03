@@ -17,20 +17,21 @@ export const company = {
 export const navLinks = [
   { href: '#apropos', label: 'À propos' },
   { href: '#services', label: 'Services' },
+  { href: '#savoir-faire', label: 'Savoir-faire' },
   { href: '#realisations', label: 'Réalisations' },
   { href: '#methode', label: 'Notre méthode' },
 ];
 
 export const services = [
-  { icon: '📐', title: 'Conception & Étude', text: "Plans architecturaux, études techniques et estimation budgétaire de vos bâtiments et ouvrages d'art." },
-  { icon: '🏗️', title: 'Réalisation & Suivi', text: "Construction clé en main, gros œuvre, second œuvre et conduite des travaux jusqu'à la livraison." },
-  { icon: '🏢', title: 'Accompagnement Real Estate', text: 'Conseil aux investisseurs et promoteurs immobiliers : faisabilité, montage et suivi de projet.' },
-  { icon: '💧', title: 'Étanchéité', text: "Toitures-terrasses, dalles, salles d'eau et fondations protégées durablement contre l'humidité." },
-  { icon: '🎨', title: 'Peinture & Staff', text: 'Peinture intérieure et extérieure, faux plafonds et moulures en staff pour des finitions soignées.' },
-  { icon: '⚡', title: 'Électricité & Plomberie', text: 'Installations électriques et sanitaires aux normes, de la conception au raccordement.' },
-  { icon: '🌴', title: 'Jardins & Piscines', text: 'Aménagement paysager, espaces verts et construction de piscines sur mesure.' },
-  { icon: '🛋️', title: 'Décoration intérieure & extérieure', text: 'Carrelage, revêtements, garde-corps inox et mise en valeur de vos espaces.' },
-  { icon: '💡', title: 'Conseils', text: "Expertise technique, diagnostic de bâtiments existants et assistance à maîtrise d'ouvrage." },
+  { icon: '📐', title: 'Conception & Étude', img: '/img/services/conception.jpg', text: "Plans architecturaux, études techniques et estimation budgétaire de vos bâtiments et ouvrages d'art." },
+  { icon: '🏗️', title: 'Réalisation & Suivi', img: '/img/services/realisation.jpg', text: "Construction clé en main, gros œuvre, second œuvre et conduite des travaux jusqu'à la livraison." },
+  { icon: '🏢', title: 'Accompagnement Real Estate', img: '/img/services/immobilier.jpg', text: 'Conseil aux investisseurs et promoteurs immobiliers : faisabilité, montage et suivi de projet.' },
+  { icon: '💧', title: 'Étanchéité', img: '/img/services/etancheite.jpg', text: "Toitures-terrasses, dalles, salles d'eau et fondations protégées durablement contre l'humidité." },
+  { icon: '🎨', title: 'Peinture & Staff', img: '/img/services/peinture.jpg', text: 'Peinture intérieure et extérieure, faux plafonds et moulures en staff pour des finitions soignées.' },
+  { icon: '⚡', title: 'Électricité & Plomberie', img: '/img/services/electricite.jpg', text: 'Installations électriques et sanitaires aux normes, de la conception au raccordement.' },
+  { icon: '🌴', title: 'Jardins & Piscines', img: '/img/services/piscine.jpg', text: 'Aménagement paysager, espaces verts et construction de piscines sur mesure.' },
+  { icon: '🛋️', title: 'Décoration intérieure & extérieure', img: '/img/services/decoration.jpg', text: 'Carrelage, revêtements, garde-corps inox et mise en valeur de vos espaces.' },
+  { icon: '💡', title: 'Conseils', img: '/img/services/conseils.jpg', text: "Expertise technique, diagnostic de bâtiments existants et assistance à maîtrise d'ouvrage." },
 ];
 
 export const projects = [
@@ -50,4 +51,22 @@ export const steps = [
 export const projectTypes = [
   'Construction neuve', 'Rénovation / Finitions', 'Étanchéité', 'Électricité / Plomberie',
   'Jardin / Piscine', 'Décoration', 'Accompagnement immobilier / Conseil', 'Autre',
+];
+
+// Photos d'illustration (licence Unsplash) : exemples de ce que nous pouvons réaliser.
+export const inspirationCategories = ['Tout', 'Construction', 'Intérieur', 'Extérieur', 'Second œuvre'];
+
+export const inspirations = [
+  { src: '/img/inspirations/villa-contemporaine.jpg', cat: 'Construction', wide: true, title: 'Villa contemporaine', text: 'Construction clé en main, du gros œuvre aux finitions.' },
+  { src: '/img/services/realisation.jpg', cat: 'Construction', title: 'Structures en béton armé', text: 'Ferraillage, coffrage et coulage des dalles et poteaux.' },
+  { src: '/img/services/immobilier.jpg', cat: 'Construction', title: 'Résidences haut standing', text: 'Projets immobiliers pour particuliers et investisseurs.' },
+  { src: '/img/inspirations/salon-moderne.jpg', cat: 'Intérieur', wide: true, title: 'Salon moderne', text: 'Aménagement, revêtements et éclairage intégré.' },
+  { src: '/img/inspirations/salle-de-bain.jpg', cat: 'Second œuvre', title: 'Salle de bain', text: 'Plomberie sanitaire, carrelage et douche à l’italienne.' },
+  { src: '/img/inspirations/decoration-salon.jpg', cat: 'Intérieur', title: 'Décoration intérieure', text: 'Ambiances chaleureuses et mobilier sur mesure.' },
+  { src: '/img/services/piscine.jpg', cat: 'Extérieur', title: 'Piscine & terrasse', text: 'Bassins, plages en bois ou carrelées, aménagements.' },
+  { src: '/img/inspirations/gazon.jpg', cat: 'Extérieur', title: 'Espaces verts', text: 'Gazon, plantations et jardins paysagers.' },
+  { src: '/img/inspirations/plomberie.jpg', cat: 'Second œuvre', title: 'Réseaux de plomberie', text: 'Alimentation, évacuation et raccordements aux normes.' },
+  { src: '/img/services/electricite.jpg', cat: 'Second œuvre', title: 'Électricité', text: 'Tableaux, câblage et mise en conformité.' },
+  { src: '/img/inspirations/sejour.jpg', cat: 'Intérieur', wide: true, title: 'Séjour lumineux', text: 'Grandes ouvertures, staff et finitions soignées.' },
+  { src: '/img/inspirations/menuiserie.jpg', cat: 'Second œuvre', title: 'Menuiserie', text: 'Bois et métal : portes, charpentes, garde-corps.' },
 ];

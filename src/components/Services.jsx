@@ -11,10 +11,15 @@ export default function Services() {
         </Reveal>
         <div className="cards">
           {services.map((s) => (
-            <Reveal as="article" className="card" key={s.title}>
-              <div className="card__icon" aria-hidden="true">{s.icon}</div>
-              <h3>{s.title}</h3>
-              <p>{s.text}</p>
+            <Reveal as="article" className="card card--media" key={s.title}>
+              <div className="card__img">
+                <img src={s.img} alt="" loading="lazy" width="800" height="600" />
+                <span className="card__icon" aria-hidden="true">{s.icon}</span>
+              </div>
+              <div className="card__body">
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+              </div>
             </Reveal>
           ))}
         </div>

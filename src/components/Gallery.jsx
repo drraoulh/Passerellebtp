@@ -13,7 +13,7 @@ export default function Gallery() {
   }, [active]);
 
   return (
-    <section className="section" id="realisations">
+    <section className="section section--alt" id="realisations">
       <div className="container">
         <Reveal className="section__head">
           <p className="eyebrow">Nos réalisations</p>

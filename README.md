@@ -1,15 +1,19 @@
 # Site web — ETS Passerelle International BTP
 
-Site vitrine statique (HTML/CSS/JS, sans dépendances) de l'entreprise ETS Passerelle International BTP, Douala — « Osons innover ! ».
+Site vitrine en **React + Vite** de l'entreprise ETS Passerelle International BTP, Douala — « Osons innover ! ».
 
-## Contenu
-- `index.html` : page unique (Accueil, À propos, Services, Réalisations, Méthode, Contact)
-- `assets/css/style.css` : styles (responsive mobile / tablette / bureau)
-- `assets/js/main.js` : menu mobile, animations, galerie, formulaire de devis (envoi via WhatsApp ou email)
-- `assets/img/` : logo et photos de chantiers
+## Structure
+- `src/data.js` : toutes les informations modifiables (coordonnées, services, réalisations, étapes)
+- `src/components/` : sections du site (Header, Hero, About, Services, Gallery, Method, Contact, Footer)
+- `src/index.css` : styles (responsive mobile / tablette / bureau)
+- `public/img/` : logo et photos de chantiers
 
-## Aperçu local
-Ouvrir `index.html` dans un navigateur, ou lancer `python3 -m http.server` puis aller sur http://localhost:8000.
+## Commandes
+```bash
+npm install
+npm run dev      # développement : http://localhost:5173
+npm run build    # version de production dans dist/
+```
 
-## Mise en ligne
-Le site peut être hébergé tel quel sur n'importe quel hébergement statique (GitHub Pages, Netlify, Vercel, ou l'hébergeur du domaine passinter-btp.com).
+## Déploiement
+Hébergé sur Vercel, connecté à ce dépôt GitHub : chaque push sur la branche principale redéploie le site.

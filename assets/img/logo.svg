@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 72" role="img" aria-label="Passerelle International BTP">
+  <g fill="#1d3a8a">
+    <rect x="22" y="4" width="10" height="64" rx="1"/>
+    <rect x="4" y="14" width="22" height="5"/>
+    <rect x="4" y="24" width="22" height="5"/>
+    <rect x="4" y="34" width="22" height="5"/>
+    <rect x="4" y="44" width="22" height="5"/>
+    <rect x="4" y="54" width="22" height="5"/>
+    <rect x="28" y="4" width="30" height="6"/>
+    <rect x="28" y="62" width="30" height="6"/>
+  </g>
+  <rect x="38" y="16" width="76" height="40" rx="3" fill="#fff" stroke="#f08a24" stroke-width="4"/>
+  <text x="76" y="48" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="30" fill="#f08a24">BTP</text>
+</svg>

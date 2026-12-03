@@ -1,21 +1,20 @@
-import Reveal from './Reveal.jsx';
+import SectionHead from './SectionHead.jsx';
 import { steps } from '../data.js';
 
 export default function Method() {
   return (
-    <section className="section section--dark" id="methode">
+    <section className="section" id="methode">
       <div className="container">
-        <Reveal className="section__head">
-          <p className="eyebrow">Notre méthode</p>
-          <h2>Un projet maîtrisé, <span className="gradient-text">étape par étape.</span></h2>
-        </Reveal>
+        <SectionHead index="05" label="Notre méthode" title="Un projet maîtrisé, étape par étape" />
         <ol className="steps">
           {steps.map((s, i) => (
-            <Reveal as="li" key={s.title}>
-              <span>{String(i + 1).padStart(2, '0')}</span>
+            <li key={s.title}>
+              <div className="steps__mark" aria-hidden="true">
+                <span>{String(i + 1).padStart(2, '0')}</span>
+              </div>
               <h3>{s.title}</h3>
               <p>{s.text}</p>
-            </Reveal>
+            </li>
           ))}
         </ol>
       </div>

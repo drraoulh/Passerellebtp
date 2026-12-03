@@ -1,4 +1,3 @@
-import { ArrowUpRight } from 'lucide-react';
 import Brand from './Brand.jsx';
 import { company, navLinks } from '../data.js';
 
@@ -15,12 +14,14 @@ export default function Footer() {
             {navLinks.map((l) => <a key={l.href} href={l.href}>{l.label}</a>)}
             <a href="#contact">Contact</a>
           </nav>
-          <a href="#contact" className="btn">Demander un devis <ArrowUpRight size={18} /></a>
+          <div className="footer__contact">
+            {company.phones.map((p) => <a key={p.tel} href={`tel:${p.tel}`} className="mono">{p.label}</a>)}
+            <a href={`mailto:${company.email}`}>{company.email}</a>
+          </div>
         </div>
-        <p className="footer__word" aria-hidden="true">PASSERELLE</p>
         <div className="footer__legal">
-          <p>{company.name} — {company.address} · RCCM {company.rccm} · NIU {company.niu}</p>
-          <p>© {new Date().getFullYear()} Passerelle International BTP. Tous droits réservés.</p>
+          <p>{company.name} · {company.address} · RCCM <span className="mono">{company.rccm}</span> · NIU <span className="mono">{company.niu}</span></p>
+          <p>© {new Date().getFullYear()} Passerelle International BTP</p>
         </div>
       </div>
     </footer>

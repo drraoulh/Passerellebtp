@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { MapPin, Phone, Mail, Send, MessageCircle } from 'lucide-react';
-import Reveal from './Reveal.jsx';
+import SectionHead from './SectionHead.jsx';
 import { company, projectTypes } from '../data.js';
 
 const empty = { nom: '', tel: '', email: '', projet: projectTypes[0], message: '' };
@@ -19,7 +19,7 @@ function buildMessage(f) {
 
 function FacebookIcon() {
   return (
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden="true">
       <path d="M14 9V7.2c0-.8.2-1.2 1.4-1.2H17V3h-2.6C11.6 3 10.6 4.3 10.6 6.9V9H8.5v3h2.1v9H14v-9h2.6l.4-3H14z" />
     </svg>
   );
@@ -59,16 +59,19 @@ export default function Contact() {
   ];
 
   return (
-    <section className="section section--contact" id="contact">
+    <section className="section section--raised" id="contact">
       <div className="container contact">
-        <Reveal className="contact__info">
-          <p className="eyebrow eyebrow--light">Contact</p>
-          <h2>Parlons de <span className="gradient-text">votre projet.</span></h2>
-          <p className="contact__lead">Décrivez-nous votre projet : nous vous recontactons rapidement pour une visite et un devis gratuit.</p>
+        <div className="contact__info">
+          <SectionHead
+            index="06"
+            label="Contact"
+            title="Parlons de votre projet"
+            text="Décrivez-nous votre projet : nous vous recontactons pour une visite et un devis gratuit"
+          />
           <ul className="contact-list">
             {contacts.map(({ Icon, title, lines, links }) => (
               <li key={title}>
-                <span className="icon-chip icon-chip--glass"><Icon size={20} strokeWidth={2} /></span>
+                <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
                 <div>
                   <strong>{title}</strong>
                   {lines?.map((l) => <span key={l}>{l}</span>)}
@@ -80,18 +83,18 @@ export default function Contact() {
             ))}
           </ul>
           <a
-            className="btn btn--whatsapp"
+            className="btn btn--secondary btn--whatsapp"
             href={`https://wa.me/${company.whatsapp}?text=${encodeURIComponent('Bonjour Passerelle International BTP, je souhaite un devis.')}`}
             target="_blank"
             rel="noopener"
           >
-            <MessageCircle size={18} strokeWidth={2.4} /> Écrire sur WhatsApp
+            <MessageCircle size={18} strokeWidth={1.5} /> Écrire sur WhatsApp
           </a>
-        </Reveal>
+        </div>
 
         <form className="form" onSubmit={submit} noValidate>
           <h3>Demande de devis</h3>
-          <p className="form__sub">Gratuit et sans engagement.</p>
+          <p className="form__sub">Gratuit et sans engagement</p>
           <div className="form__row">
             <label>Nom complet<input type="text" autoComplete="name" required {...field('nom')} /></label>
             <label>Téléphone<input type="tel" autoComplete="tel" placeholder="+237 ..." required {...field('tel')} /></label>
@@ -105,9 +108,9 @@ export default function Contact() {
           <label>Votre message
             <textarea rows="4" placeholder="Localisation, surface, délais souhaités..." required {...field('message')} />
           </label>
-          <button type="submit" className="btn btn--full btn--lg">Envoyer ma demande <Send size={18} strokeWidth={2.4} /></button>
+          <button type="submit" className="btn btn--full btn--lg">Envoyer ma demande <Send size={16} strokeWidth={1.5} /></button>
           <p className="form__note" role="status">
-            {sent === 'invalid' && 'Merci de remplir les champs obligatoires.'}
+            {sent === 'invalid' && 'Merci de remplir le nom, le téléphone et le message'}
             {sent && sent !== 'invalid' && (
               <>
                 WhatsApp s'ouvre avec votre demande. Vous pouvez aussi nous écrire à{' '}

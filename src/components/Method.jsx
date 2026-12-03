@@ -7,7 +7,7 @@ export default function Method() {
       <div className="container">
         <Reveal className="section__head">
           <p className="eyebrow">Notre méthode</p>
-          <h2>Un projet maîtrisé, étape par étape</h2>
+          <h2>Un projet maîtrisé, <span className="gradient-text">étape par étape.</span></h2>
         </Reveal>
         <ol className="steps">
           {steps.map((s, i) => (

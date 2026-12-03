@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { MapPin, Phone, Mail, Send, MessageCircle } from 'lucide-react';
 import Reveal from './Reveal.jsx';
 import { company, projectTypes } from '../data.js';
 
@@ -13,6 +14,14 @@ function buildMessage(f) {
     `Téléphone : ${f.tel}\n` +
     (f.email ? `Email : ${f.email}\n` : '') +
     `\n${f.message}`
+  );
+}
+
+function FacebookIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+      <path d="M14 9V7.2c0-.8.2-1.2 1.4-1.2H17V3h-2.6C11.6 3 10.6 4.3 10.6 6.9V9H8.5v3h2.1v9H14v-9h2.6l.4-3H14z" />
+    </svg>
   );
 }
 
@@ -42,26 +51,33 @@ export default function Contact() {
 
   const field = (name) => ({ name, value: form[name], onChange: update, className: errors[name] ? 'is-invalid' : undefined });
 
+  const contacts = [
+    { Icon: MapPin, title: 'Adresse', lines: [company.address, company.bp] },
+    { Icon: Phone, title: 'Téléphone', links: company.phones.map((p) => ({ href: `tel:${p.tel}`, label: p.label })) },
+    { Icon: Mail, title: 'Email', links: [{ href: `mailto:${company.email}`, label: company.email }] },
+    { Icon: FacebookIcon, title: 'Facebook', links: [{ href: company.facebook.url, label: company.facebook.label, ext: true }] },
+  ];
+
   return (
-    <section className="section" id="contact">
-      <div className="container split split--contact">
-        <Reveal>
-          <p className="eyebrow">Contact</p>
-          <h2>Parlons de votre projet</h2>
-          <p>Décrivez-nous votre projet : nous vous recontactons rapidement pour une visite et un devis gratuit.</p>
+    <section className="section section--contact" id="contact">
+      <div className="container contact">
+        <Reveal className="contact__info">
+          <p className="eyebrow eyebrow--light">Contact</p>
+          <h2>Parlons de <span className="gradient-text">votre projet.</span></h2>
+          <p className="contact__lead">Décrivez-nous votre projet : nous vous recontactons rapidement pour une visite et un devis gratuit.</p>
           <ul className="contact-list">
-            <li><span aria-hidden="true">📍</span><div><strong>Adresse</strong>{company.address}<br />{company.bp}</div></li>
-            <li>
-              <span aria-hidden="true">📞</span>
-              <div>
-                <strong>Téléphone</strong>
-                {company.phones.map((p, i) => (
-                  <span key={p.tel}>{i > 0 && <br />}<a href={`tel:${p.tel}`}>{p.label}</a></span>
-                ))}
-              </div>
-            </li>
-            <li><span aria-hidden="true">✉️</span><div><strong>Email</strong><a href={`mailto:${company.email}`}>{company.email}</a></div></li>
-            <li><span aria-hidden="true">👍</span><div><strong>Facebook</strong><a href={company.facebook.url} target="_blank" rel="noopener">{company.facebook.label}</a></div></li>
+            {contacts.map(({ Icon, title, lines, links }) => (
+              <li key={title}>
+                <span className="icon-chip icon-chip--glass"><Icon size={20} strokeWidth={2} /></span>
+                <div>
+                  <strong>{title}</strong>
+                  {lines?.map((l) => <span key={l}>{l}</span>)}
+                  {links?.map((l) => (
+                    <a key={l.href} href={l.href} {...(l.ext ? { target: '_blank', rel: 'noopener' } : {})}>{l.label}</a>
+                  ))}
+                </div>
+              </li>
+            ))}
           </ul>
           <a
             className="btn btn--whatsapp"
@@ -69,12 +85,13 @@ export default function Contact() {
             target="_blank"
             rel="noopener"
           >
-            Écrire sur WhatsApp
+            <MessageCircle size={18} strokeWidth={2.4} /> Écrire sur WhatsApp
           </a>
         </Reveal>
 
         <form className="form" onSubmit={submit} noValidate>
           <h3>Demande de devis</h3>
+          <p className="form__sub">Gratuit et sans engagement.</p>
           <div className="form__row">
             <label>Nom complet<input type="text" autoComplete="name" required {...field('nom')} /></label>
             <label>Téléphone<input type="tel" autoComplete="tel" placeholder="+237 ..." required {...field('tel')} /></label>
@@ -88,7 +105,7 @@ export default function Contact() {
           <label>Votre message
             <textarea rows="4" placeholder="Localisation, surface, délais souhaités..." required {...field('message')} />
           </label>
-          <button type="submit" className="btn btn--full">Envoyer ma demande</button>
+          <button type="submit" className="btn btn--full btn--lg">Envoyer ma demande <Send size={18} strokeWidth={2.4} /></button>
           <p className="form__note" role="status">
             {sent === 'invalid' && 'Merci de remplir les champs obligatoires.'}
             {sent && sent !== 'invalid' && (

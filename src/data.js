@@ -23,15 +23,15 @@ export const navLinks = [
 ];
 
 export const services = [
-  { icon: '📐', title: 'Conception & Étude', img: '/img/services/conception.jpg', text: "Plans architecturaux, études techniques et estimation budgétaire de vos bâtiments et ouvrages d'art." },
-  { icon: '🏗️', title: 'Réalisation & Suivi', img: '/img/services/realisation.jpg', text: "Construction clé en main, gros œuvre, second œuvre et conduite des travaux jusqu'à la livraison." },
-  { icon: '🏢', title: 'Accompagnement Real Estate', img: '/img/services/immobilier.jpg', text: 'Conseil aux investisseurs et promoteurs immobiliers : faisabilité, montage et suivi de projet.' },
-  { icon: '💧', title: 'Étanchéité', img: '/img/services/etancheite.jpg', text: "Toitures-terrasses, dalles, salles d'eau et fondations protégées durablement contre l'humidité." },
-  { icon: '🎨', title: 'Peinture & Staff', img: '/img/services/peinture.jpg', text: 'Peinture intérieure et extérieure, faux plafonds et moulures en staff pour des finitions soignées.' },
-  { icon: '⚡', title: 'Électricité & Plomberie', img: '/img/services/electricite.jpg', text: 'Installations électriques et sanitaires aux normes, de la conception au raccordement.' },
-  { icon: '🌴', title: 'Jardins & Piscines', img: '/img/services/piscine.jpg', text: 'Aménagement paysager, espaces verts et construction de piscines sur mesure.' },
-  { icon: '🛋️', title: 'Décoration intérieure & extérieure', img: '/img/services/decoration.jpg', text: 'Carrelage, revêtements, garde-corps inox et mise en valeur de vos espaces.' },
-  { icon: '💡', title: 'Conseils', img: '/img/services/conseils.jpg', text: "Expertise technique, diagnostic de bâtiments existants et assistance à maîtrise d'ouvrage." },
+  { icon: 'PencilRuler', title: 'Conception & Étude', img: '/img/services/conception.jpg', text: "Plans architecturaux, études techniques et estimation budgétaire de vos bâtiments et ouvrages d'art." },
+  { icon: 'HardHat', title: 'Réalisation & Suivi', img: '/img/services/realisation.jpg', text: "Construction clé en main, gros œuvre, second œuvre et conduite des travaux jusqu'à la livraison." },
+  { icon: 'Building2', title: 'Accompagnement Real Estate', img: '/img/services/immobilier.jpg', text: 'Conseil aux investisseurs et promoteurs immobiliers : faisabilité, montage et suivi de projet.' },
+  { icon: 'Droplets', title: 'Étanchéité', img: '/img/services/etancheite.jpg', text: "Toitures-terrasses, dalles, salles d'eau et fondations protégées durablement contre l'humidité." },
+  { icon: 'PaintRoller', title: 'Peinture & Staff', img: '/img/services/peinture.jpg', text: 'Peinture intérieure et extérieure, faux plafonds et moulures en staff pour des finitions soignées.' },
+  { icon: 'Zap', title: 'Électricité & Plomberie', img: '/img/services/electricite.jpg', text: 'Installations électriques et sanitaires aux normes, de la conception au raccordement.' },
+  { icon: 'Waves', title: 'Jardins & Piscines', img: '/img/services/piscine.jpg', text: 'Aménagement paysager, espaces verts et construction de piscines sur mesure.' },
+  { icon: 'Sofa', title: 'Décoration intérieure & extérieure', img: '/img/services/decoration.jpg', text: 'Carrelage, revêtements, garde-corps inox et mise en valeur de vos espaces.' },
+  { icon: 'Lightbulb', title: 'Conseils', img: '/img/services/conseils.jpg', text: "Expertise technique, diagnostic de bâtiments existants et assistance à maîtrise d'ouvrage." },
 ];
 
 export const projects = [

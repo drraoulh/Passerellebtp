@@ -17,7 +17,7 @@ export default function Gallery() {
       <div className="container">
         <Reveal className="section__head">
           <p className="eyebrow">Nos réalisations</p>
-          <h2>Sur le terrain, au plus près de vos chantiers</h2>
+          <h2>Sur le terrain, <span className="muted">au plus près de vos chantiers.</span></h2>
           <p>Quelques images de nos chantiers en cours de finition à Douala : carrelage extérieur, menuiserie métallique, staff, garde-corps inox.</p>
         </Reveal>
         <div className="gallery">

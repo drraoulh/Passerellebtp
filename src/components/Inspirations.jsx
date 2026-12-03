@@ -19,7 +19,7 @@ export default function Inspirations() {
       <div className="container">
         <Reveal className="section__head">
           <p className="eyebrow">Notre savoir-faire</p>
-          <h2>Ce que nous pouvons réaliser pour vous</h2>
+          <h2>Ce que nous pouvons <span className="gradient-text">réaliser pour vous.</span></h2>
           <p>Villas, intérieurs, piscines, jardins, réseaux techniques : un aperçu des ouvrages que nos équipes conçoivent et réalisent.</p>
         </Reveal>
 

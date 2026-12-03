@@ -4,7 +4,8 @@ Site vitrine en **React + Vite** de l'entreprise ETS Passerelle International BT
 
 ## Structure
 - `src/data.js` : toutes les informations modifiables (coordonnées, services, réalisations, étapes)
-- `src/components/` : sections du site (Header, Hero, About, Services, Gallery, Method, Contact, Footer)
+- `src/components/` : sections du site (Header, Hero, About, Services, Inspirations, Gallery, Method, Contact, Footer)
+- Icônes : [lucide-react](https://lucide.dev), police : Manrope
 - `src/index.css` : styles (responsive mobile / tablette / bureau)
 - `public/img/` : logo et photos de chantiers
 
